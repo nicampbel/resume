@@ -75,7 +75,7 @@ Previous work on different projects:
 
 
 
-1 year
+2 years
 
 - Collaborated with multiple stakeholders to derive business requirements, translating them into technical requirements for a system.
 
@@ -103,7 +103,7 @@ Previous work on different projects:
 
 
 
-1 year
+2 months
 
 - Rotated through Industrial Automation and Water teams
 
