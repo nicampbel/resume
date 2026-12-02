@@ -43,7 +43,19 @@
 
 1 year
 
-- Currently migrating on-premises data infrastructure to a cloud-native architecture on GCP, creating a centralised lake-house for data analystics and ML use cases.
+- Plan, build and test PySpark (Dataproc) pipelines migrating on-premises data into a layered BigQuery lakehouse, orchestrated with Airflow
+
+- Develop shared Python frameworks and Spark tooling that generate pipeline configs, SQL and data checks from spec-driven data contracts, with automated tests
+
+- Maintain production batch, file and streaming pipelines during migration through monitoring, root-cause analysis, backfills and schema changes
+
+
+
+Previous work on different projects:
+
+
+
+
 
 - Migrated legacy data infrastructure to a cloud-native architecture on GCP, ingesting on-premises relational databases, SaaS platforms (Salesforce, Jira), ERP systems, and internal case management systems into BigQuery
 
@@ -65,7 +77,7 @@
 
 1 year
 
-- Collaborated with multiple stakeholders to derrive business requirements, transalating them into technical requirements for a system.
+- Collaborated with multiple stakeholders to derive business requirements, translating them into technical requirements for a system.
 
 - Designed software architectures integrating heterogeneous digital twin platforms across the vehicle lifecycle, applying cloud services and knowledge graphs for DevOps integration and lifecycle analytics.
 
@@ -145,18 +157,20 @@ May 2026
 
 Nicholas Campbell, Prof. Anton H. Basson, Prof. Karel K. Kruger
 
-[10.1007/978-3-032-18786-4_15](https://doi.org/10.1007/978-3-032-18786-4_15) (Proceedings of SOHOMA (Service Oriented, Holonic and Multi-agent Manufacturing Systems for Industry of the Future) 2025)
+*Proceedings of SOHOMA 2025*
+
+[10.1007/978-3-032-18786-4_15](https://doi.org/10.1007/978-3-032-18786-4_15)
 
 
 
 # Skills
-**Languages:** Python, SQL, JavaScript, C
+**Languages:** Python (PySpark, pytest), SQL, TypeScript, JavaScript, C
 
-**Databases:** BigQuery, PostgreSQL, Oracle, MySQL
+**Databases:** BigQuery, PostgreSQL, Oracle, MySQL, Informix, Hive
 
-**Cloud & Infrastructure:** Google Cloud Platform (BQ, GCS, Dataproc), Apache Airflow, GitLab CI/CD, GitHub Actions, Docker; some experience with AWS & Azure
+**Cloud & Infrastructure:** Google Cloud Platform (BigQuery, GCS, Dataproc, Dataflow, Cloud Composer), GitLab CI/CD, GitHub Actions, Docker, OpenShift, Grafana; some experience with AWS & Azure
 
-**Data Engineering:** ETL pipeline development, data warehouse optimisation, CI/CD automation, Spark
+**Data Engineering:** Spark, Airflow, Kafka, metadata-driven ingestion, lakehouse architecture, schema evolution, data quality, performance tuning
 
 **Mechatronics:** Embedded systems, CAD, control systems, signal processing
 
