@@ -74,8 +74,8 @@ cv:
       - company: BMW IT Hub South Africa
         position: Graduate Researcher
         # location: Stellenbosch & Pretoria, South Africa
-        start_date: 2024
-        end_date: 2025
+        # Custom text: RenderCV would calculate 2024-2025 as "1 year"
+        date: "2024 – 2025\n\n2 years"
         highlights:
           - Collaborated with multiple stakeholders to derive business requirements,
             translating them into technical requirements for a system.
@@ -99,8 +99,8 @@ cv:
       - company: Zutari
         position: Engineering Intern
         # location: South Africa
-        start_date: 2022
-        end_date: 2023
+        # Custom text: RenderCV would calculate 2022-2023 as "1 year"
+        date: "2022 – 2023\n\n2 months"
         highlights:
           - Rotated through Industrial Automation and Water teams
           - Developed a GeoFencing application in Ignition Perspective using
